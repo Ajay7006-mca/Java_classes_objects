@@ -6,10 +6,9 @@ public class PalindromeChecker {
     }
 
     public boolean isPalindrome() {
-        String clean = text.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
-        int left = 0, right = clean.length() - 1;
+        int left = 0, right = text.length() - 1;
         while (left < right) {
-            if (clean.charAt(left) != clean.charAt(right)) return false;
+            if (text.charAt(left) != text.charAt(right)) return false;
             left++;
             right--;
         }
